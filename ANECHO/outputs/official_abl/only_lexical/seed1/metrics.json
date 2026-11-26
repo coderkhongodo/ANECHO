@@ -1,0 +1,42 @@
+{
+  "test": {
+    "accuracy": 0.8471943887775552,
+    "macro_f1": 0.8468619375267743,
+    "fake_precision": 0.884828349944629,
+    "fake_recall": 0.799,
+    "fake_f1": 0.8397267472411981,
+    "real_precision": 0.8161024702653248,
+    "real_recall": 0.8955823293172691,
+    "real_f1": 0.8539971278123504,
+    "auroc": 0.9273514056224899,
+    "nll": 0.37496539639569343
+  },
+  "objective": 0.18681983649730682,
+  "weights": {
+    "lex12": 1.0774000883102417,
+    "lex24": 1.316192626953125,
+    "ridge": 0.2902725169658661
+  },
+  "left_out_groups": 3565,
+  "seconds": 22.277066469192505,
+  "config": {
+    "manifest": "../COOLANT++/data/weibo/manifest_echo.jsonl",
+    "image_root": null,
+    "text_encoder": "bert-base-chinese",
+    "views": "lexical",
+    "cross": false,
+    "groups": "echo",
+    "echo_threshold": 0.4,
+    "echo_text": true,
+    "echo_image": true,
+    "learn": true,
+    "val_ratio": 0.1,
+    "val_seed": 1,
+    "cap": 0,
+    "steps": 60,
+    "lr": 0.1,
+    "seed": 1,
+    "cache_dir": "cache",
+    "output_dir": "outputs/official_abl/only_lexical/seed1"
+  }
+}

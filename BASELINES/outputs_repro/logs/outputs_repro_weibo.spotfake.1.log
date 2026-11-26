@@ -1,0 +1,23 @@
+spotfake: train=6777 val=754 test=1996 on cuda
+epoch 01 loss=0.4165 val_acc=0.8846
+epoch 02 loss=0.2365 val_acc=0.9151
+epoch 03 loss=0.2083 val_acc=0.9045
+epoch 04 loss=0.1804 val_acc=0.9058
+epoch 05 loss=0.1541 val_acc=0.9231
+epoch 06 loss=0.1425 val_acc=0.9164
+epoch 07 loss=0.1378 val_acc=0.9244
+epoch 08 loss=0.1184 val_acc=0.9271
+epoch 09 loss=0.1063 val_acc=0.9045
+epoch 10 loss=0.1019 val_acc=0.9297
+epoch 11 loss=0.0832 val_acc=0.9297
+epoch 12 loss=0.0895 val_acc=0.9231
+epoch 13 loss=0.0720 val_acc=0.9297
+epoch 14 loss=0.0676 val_acc=0.9204
+epoch 15 loss=0.0606 val_acc=0.9218
+epoch 16 loss=0.0540 val_acc=0.9297
+epoch 17 loss=0.0491 val_acc=0.9178
+epoch 18 loss=0.0485 val_acc=0.9218
+epoch 19 loss=0.0425 val_acc=0.9138
+epoch 20 loss=0.0466 val_acc=0.9178
+early stop, best epoch 10
+test: {"accuracy": 0.8838, "macro_f1": 0.8838, "fake_precision": 0.878, "fake_recall": 0.892, "fake_f1": 0.8849, "real_precision": 0.8898, "real_recall": 0.8755, "real_f1": 0.8826, "auroc": 0.9466}

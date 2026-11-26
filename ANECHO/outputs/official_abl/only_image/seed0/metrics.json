@@ -1,0 +1,43 @@
+{
+  "test": {
+    "accuracy": 0.7314629258517034,
+    "macro_f1": 0.7314173532763961,
+    "fake_precision": 0.7270058708414873,
+    "fake_recall": 0.743,
+    "fake_f1": 0.734915924826904,
+    "real_precision": 0.7361396303901437,
+    "real_recall": 0.7198795180722891,
+    "real_f1": 0.7279187817258883,
+    "auroc": 0.798667670682731,
+    "nll": 0.5466962735306345
+  },
+  "objective": 0.5344226956367493,
+  "weights": {
+    "stage2": 2.2090063095092773,
+    "stage3": 0.8640875220298767,
+    "stage4": 0.5446149706840515,
+    "ridge": 0.05182647502422333
+  },
+  "left_out_groups": 3470,
+  "seconds": 20.260496377944946,
+  "config": {
+    "manifest": "../COOLANT++/data/weibo/manifest_echo.jsonl",
+    "image_root": null,
+    "text_encoder": "bert-base-chinese",
+    "views": "image",
+    "cross": false,
+    "groups": "echo",
+    "echo_threshold": 0.4,
+    "echo_text": true,
+    "echo_image": true,
+    "learn": true,
+    "val_ratio": 0.1,
+    "val_seed": 0,
+    "cap": 0,
+    "steps": 60,
+    "lr": 0.1,
+    "seed": 1,
+    "cache_dir": "cache",
+    "output_dir": "outputs/official_abl/only_image/seed0"
+  }
+}

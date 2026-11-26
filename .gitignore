@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+/data/weibo/
+/data/weibo21/
+/data/twitter/
+/data/sources/
+/reruns/
+**/cache/

@@ -1,0 +1,4 @@
+coolant seed1 accuracy: 0.8938 +- n/a (n=1, sample std) macro_f1: 0.8938 +- n/a (n=1, sample std) fake_f1: 0.8939 +- n/a (n=1, sample std)  
+coolant seed2 accuracy: 0.8858 +- n/a (n=1, sample std) macro_f1: 0.8858 +- n/a (n=1, sample std) fake_f1: 0.8848 +- n/a (n=1, sample std)  
+coolant seed3 accuracy: 0.8863 +- n/a (n=1, sample std) macro_f1: 0.8862 +- n/a (n=1, sample std) fake_f1: 0.8841 +- n/a (n=1, sample std)  
+O1_DONE

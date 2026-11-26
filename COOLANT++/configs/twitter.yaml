@@ -1,0 +1,5 @@
+# Twitter (MediaEval image-verification-corpus). Tweets are multilingual; the paper
+# only says "BERT-base". bert-base-multilingual-cased is a sensible alternative.
+manifest: ../data/twitter/manifest.jsonl
+text_encoder: bert-base-uncased
+output_dir: outputs/twitter

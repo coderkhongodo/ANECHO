@@ -1,0 +1,7 @@
+plain seed1 test: {"accuracy": 0.8993, "macro_f1": 0.8993, "fake_precision": 0.8875, "fake_recall": 0.915, "fake_f1": 0.901, "real_precision": 0.9119, "real_recall": 0.8835, "real_f1": 0.8975, "auroc": 0.9562} 
+coolantpp seed1 test: {"accuracy": 0.9008, "macro_f1": 0.9008, "fake_precision": 0.9109, "fake_recall": 0.889, "fake_f1": 0.8998, "real_precision": 0.8912, "real_recall": 0.9127, "real_f1": 0.9018, "alignment_kl": 0.116, "top1_agreement": 0.6613, "r_at_1": 0.0, "prototype_per 
+plain seed2 test: {"accuracy": 0.9048, "macro_f1": 0.9047, "fake_precision": 0.8835, "fake_recall": 0.933, "fake_f1": 0.9076, "real_precision": 0.9287, "real_recall": 0.8765, "real_f1": 0.9019, "auroc": 0.9595} 
+coolantpp seed2 test: {"accuracy": 0.9103, "macro_f1": 0.9103, "fake_precision": 0.9044, "fake_recall": 0.918, "fake_f1": 0.9112, "real_precision": 0.9164, "real_recall": 0.9026, "real_f1": 0.9095, "alignment_kl": 0.1078, "top1_agreement": 0.6894, "r_at_1": 0.0008, "prototype 
+plain seed3 test: {"accuracy": 0.8943, "macro_f1": 0.8942, "fake_precision": 0.9219, "fake_recall": 0.862, "fake_f1": 0.891, "real_precision": 0.8699, "real_recall": 0.9267, "real_f1": 0.8974, "auroc": 0.9617} 
+coolantpp seed3 test: {"accuracy": 0.9058, "macro_f1": 0.9058, "fake_precision": 0.922, "fake_recall": 0.887, "fake_f1": 0.9042, "real_precision": 0.8907, "real_recall": 0.9247, "real_f1": 0.9074, "alignment_kl": 0.082, "top1_agreement": 0.7229, "r_at_1": 0.0008, "prototype_p 
+O1_DONE

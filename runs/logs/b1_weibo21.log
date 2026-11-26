@@ -1,0 +1,7 @@
+weibo21 spotfake seed1 test: {"accuracy": 0.8601, "macro_f1": 0.8592, "fake_precision": 0.8245, "fake_recall": 0.8723, "fake_f1": 0.8477, "real "best_epoch": 21 "seconds": 97  
+weibo21 eann seed1 test: {"accuracy": 0.8653, "macro_f1": 0.8651, "fake_precision": 0.7993, "fake_recall": 0.9323, "fake_f1": 0.8607, "real "best_epoch": 2 "seconds": 7  
+weibo21 mvae seed1 test: {"accuracy": 0.4465, "macro_f1": 0.3087, "fake_precision": 0.4465, "fake_recall": 1.0, "fake_f1": 0.6173, "real_pr "best_epoch": 1 "seconds": 14  
+weibo21 cafe seed1 test: {"accuracy": 0.8601, "macro_f1": 0.86, "fake_precision": 0.7944, "fake_recall": 0.9265, "fake_f1": 0.8554, "real_p "best_epoch": 11 "seconds": 36  
+weibo21 mcan seed1 test: {"accuracy": 0.8938, "macro_f1": 0.8924, "fake_precision": 0.8863, "fake_recall": 0.8743, "fake_f1": 0.8802, "real "best_epoch": 16 "seconds": 43  
+weibo21 fndclip seed1 test: {"accuracy": 0.9007, "macro_f1": 0.8997, "fake_precision": 0.8821, "fake_recall": 0.8975, "fake_f1": 0.8897, "real "best_epoch": 5 "seconds": 56  
+B1_weibo21_DONE

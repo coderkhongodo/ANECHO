@@ -1,0 +1,36 @@
+train=4329 in 3594 echo groups, val=481 test=1158 on cuda; weight range 1.000-1.000
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 4933.89it/s]
+[transformers] [1mBertModel LOAD REPORT[0m from: bert-base-chinese
+Key                                        | Status     |  | 
+-------------------------------------------+------------+--+-
+bert.pooler.dense.weight                   | UNEXPECTED |  | 
+bert.pooler.dense.bias                     | UNEXPECTED |  | 
+cls.predictions.transform.dense.weight     | UNEXPECTED |  | 
+cls.predictions.bias                       | UNEXPECTED |  | 
+cls.seq_relationship.weight                | UNEXPECTED |  | 
+cls.predictions.transform.dense.bias       | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |  | 
+cls.seq_relationship.bias                  | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+epoch 01 loss=0.4722 | val_acc=0.8108 auroc=0.9110 | 34.7s
+epoch 02 loss=0.2199 | val_acc=0.8441 auroc=0.9267 | 37.6s
+epoch 03 loss=0.0985 | val_acc=0.8607 auroc=0.9313 | 38.1s
+epoch 04 loss=0.0433 | val_acc=0.8753 auroc=0.9372 | 32.6s
+epoch 05 loss=0.0273 | val_acc=0.8669 auroc=0.9425 | 37.6s
+epoch 06 loss=0.0134 | val_acc=0.8732 auroc=0.9401 | 38.5s
+epoch 07 loss=0.0075 | val_acc=0.8462 auroc=0.9389 | 35.1s
+epoch 08 loss=0.0064 | val_acc=0.8898 auroc=0.9476 | 36.3s
+epoch 09 loss=0.0038 | val_acc=0.8233 auroc=0.9306 | 37.8s
+epoch 10 loss=0.0034 | val_acc=0.8711 auroc=0.9476 | 37.9s
+epoch 11 loss=0.0024 | val_acc=0.8358 auroc=0.9346 | 33.9s
+epoch 12 loss=0.0017 | val_acc=0.8274 auroc=0.9335 | 38.6s
+epoch 13 loss=0.0023 | val_acc=0.8565 auroc=0.9389 | 38.5s
+epoch 14 loss=0.0020 | val_acc=0.8586 auroc=0.9421 | 33.4s
+epoch 15 loss=0.0027 | val_acc=0.8503 auroc=0.9331 | 38.1s
+epoch 16 loss=0.0022 | val_acc=0.8711 auroc=0.9419 | 39.5s
+epoch 17 loss=0.0014 | val_acc=0.8586 auroc=0.9438 | 34.2s
+epoch 18 loss=0.0008 | val_acc=0.8441 auroc=0.9394 | 39.1s
+test: {"accuracy": 0.905, "macro_f1": 0.9036, "fake_precision": 0.9062, "fake_recall": 0.8781, "fake_f1": 0.8919, "real_precision": 0.9041, "real_recall": 0.9267, "real_f1": 0.9153, "auroc": 0.9595}

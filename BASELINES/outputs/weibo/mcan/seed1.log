@@ -1,0 +1,20 @@
+mcan: train=6777 val=754 test=1996 on cuda
+epoch 01 loss=0.3877 val_acc=0.8886
+epoch 02 loss=0.1852 val_acc=0.8846
+epoch 03 loss=0.1436 val_acc=0.9390
+epoch 04 loss=0.1136 val_acc=0.9363
+epoch 05 loss=0.0979 val_acc=0.9363
+epoch 06 loss=0.0697 val_acc=0.9284
+epoch 07 loss=0.0582 val_acc=0.9430
+epoch 08 loss=0.0336 val_acc=0.9257
+epoch 09 loss=0.0308 val_acc=0.9377
+epoch 10 loss=0.0229 val_acc=0.9363
+epoch 11 loss=0.0236 val_acc=0.9324
+epoch 12 loss=0.0195 val_acc=0.9337
+epoch 13 loss=0.0162 val_acc=0.9403
+epoch 14 loss=0.0150 val_acc=0.9430
+epoch 15 loss=0.0228 val_acc=0.9178
+epoch 16 loss=0.0095 val_acc=0.9390
+epoch 17 loss=0.0036 val_acc=0.9403
+early stop, best epoch 7
+test: {"accuracy": 0.8813, "macro_f1": 0.8811, "fake_precision": 0.916, "fake_recall": 0.84, "fake_f1": 0.8764, "real_precision": 0.8517, "real_recall": 0.9227, "real_f1": 0.8858, "auroc": 0.9566}

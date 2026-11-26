@@ -1,0 +1,39 @@
+COOLANT++/data/weibo21/manifest_echo.jsonl: train=4329 val=481 test=1158 on cuda
+
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 197/197 [00:00<00:00, 4803.22it/s]
+[transformers] [1mBertModel LOAD REPORT[0m from: bert-base-chinese
+Key                                        | Status     |  | 
+-------------------------------------------+------------+--+-
+cls.predictions.transform.dense.bias       | UNEXPECTED |  | 
+cls.predictions.bias                       | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED |  | 
+bert.pooler.dense.weight                   | UNEXPECTED |  | 
+bert.pooler.dense.bias                     | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |  | 
+cls.predictions.transform.dense.weight     | UNEXPECTED |  | 
+cls.seq_relationship.bias                  | UNEXPECTED |  | 
+cls.seq_relationship.weight                | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+parameters: 129.9M total, 129.9M trainable
+epoch 01 loss=0.6800 cls=0.6918 cc=0.1067 rf=1.0870 reg=-0.5487 | val_acc=0.5198 proto_v/t=7.4/7.3 | 49.5s
+epoch 02 loss=0.6426 cls=0.6915 cc=0.0013 rf=0.2858 reg=-0.5492 | val_acc=0.5198 proto_v/t=5.0/5.0 | 50.3s
+epoch 03 loss=0.6388 cls=0.6916 cc=0.0014 rf=0.0921 reg=-0.5492 | val_acc=0.5198 proto_v/t=4.5/4.5 | 49.2s
+epoch 04 loss=0.5842 cls=0.5899 cc=0.2135 rf=0.1037 reg=-0.5054 | val_acc=0.8233 proto_v/t=2.7/2.6 | 48.3s
+epoch 05 loss=0.2205 cls=0.2194 cc=0.2411 rf=0.1330 reg=-0.4974 | val_acc=0.8482 proto_v/t=2.3/2.3 | 52.5s
+epoch 06 loss=0.0294 cls=0.0470 cc=0.1526 rf=0.1210 reg=-0.5052 | val_acc=0.8711 proto_v/t=2.3/2.2 | 47.0s
+epoch 07 loss=-0.0162 cls=0.0148 cc=0.0990 rf=0.1123 reg=-0.5303 | val_acc=0.8877 proto_v/t=2.2/2.2 | 51.3s
+epoch 08 loss=-0.0335 cls=0.0066 cc=0.0582 rf=0.0996 reg=-0.5370 | val_acc=0.8628 proto_v/t=2.2/2.2 | 45.9s
+epoch 09 loss=-0.0416 cls=0.0029 cc=0.0382 rf=0.0917 reg=-0.5402 | val_acc=0.8669 proto_v/t=2.2/2.2 | 47.7s
+epoch 10 loss=-0.0447 cls=0.0018 cc=0.0306 rf=0.0849 reg=-0.5429 | val_acc=0.8565 proto_v/t=2.1/2.1 | 47.9s
+epoch 11 loss=-0.0462 cls=0.0020 cc=0.0231 rf=0.0799 reg=-0.5444 | val_acc=0.8732 proto_v/t=2.1/2.1 | 50.6s
+epoch 12 loss=-0.0460 cls=0.0023 cc=0.0236 rf=0.0763 reg=-0.5452 | val_acc=0.8815 proto_v/t=2.1/2.1 | 44.2s
+epoch 13 loss=-0.0483 cls=0.0010 cc=0.0198 rf=0.0670 reg=-0.5461 | val_acc=0.8732 proto_v/t=2.1/2.1 | 53.9s
+epoch 14 loss=-0.0493 cls=0.0010 cc=0.0157 rf=0.0629 reg=-0.5468 | val_acc=0.8711 proto_v/t=2.1/2.1 | 44.7s
+epoch 15 loss=-0.0500 cls=0.0007 cc=0.0141 rf=0.0572 reg=-0.5473 | val_acc=0.8503 proto_v/t=2.1/2.1 | 51.9s
+epoch 16 loss=-0.0508 cls=0.0006 cc=0.0113 rf=0.0535 reg=-0.5476 | val_acc=0.8794 proto_v/t=2.1/2.1 | 47.4s
+epoch 17 loss=-0.0505 cls=0.0009 cc=0.0118 rf=0.0506 reg=-0.5479 | val_acc=0.8524 proto_v/t=2.1/2.1 | 46.7s
+early stop: no improvement for 10 epochs
+test: {"accuracy": 0.8964, "macro_f1": 0.896, "fake_precision": 0.8452, "fake_recall": 0.94, "fake_f1": 0.8901, "real_precision": 0.9468, "real_recall": 0.8612, "real_f1": 0.902, "alignment_kl": 0.2706, "top1_agreement": 0.7401, "r_at_1": 0.0006, "prototype_perplexity_v": 2.2133, "prototype_perplexity_t": 2.2203, "gate_v": 0.2893, "gate_t": 0.2816, "gate_f": 0.4291}

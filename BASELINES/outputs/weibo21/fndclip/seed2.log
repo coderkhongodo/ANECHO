@@ -1,0 +1,15 @@
+fndclip: train=4329 val=481 test=1158 on cuda
+epoch 01 loss=0.3348 val_acc=0.8836
+epoch 02 loss=0.1562 val_acc=0.8940
+epoch 03 loss=0.0927 val_acc=0.8877
+epoch 04 loss=0.0537 val_acc=0.8940
+epoch 05 loss=0.0361 val_acc=0.8669
+epoch 06 loss=0.0337 val_acc=0.8773
+epoch 07 loss=0.0306 val_acc=0.8753
+epoch 08 loss=0.0247 val_acc=0.8732
+epoch 09 loss=0.0172 val_acc=0.8711
+epoch 10 loss=0.0200 val_acc=0.8898
+epoch 11 loss=0.0152 val_acc=0.8898
+epoch 12 loss=0.0180 val_acc=0.8898
+early stop, best epoch 2
+test: {"accuracy": 0.8964, "macro_f1": 0.895, "fake_precision": 0.89, "fake_recall": 0.8762, "fake_f1": 0.883, "real_precision": 0.9014, "real_recall": 0.9126, "real_f1": 0.907, "auroc": 0.9576}

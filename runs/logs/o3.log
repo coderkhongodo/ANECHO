@@ -1,0 +1,10 @@
+anecho twitter seed0 test: {"accuracy": 0.427, "macro_f1": 0.3534, "fake_precision": 0.5155, "fake_recall": 0.0778, "fake_f1": 0.1351, "real_precision": 0.4186, "real_recall": 0.9008, "real_f1": 0.5716, "auroc": 0.7167, " 
+anecho twitter seed1 test: {"accuracy": 0.6867, "macro_f1": 0.6817, "fake_precision": 0.739, "fake_recall": 0.7045, "fake_f1": 0.7213, "real_precision": 0.623, "real_recall": 0.6624, "real_f1": 0.6421, "auroc": 0.7616, "n 
+anecho twitter seed2 test: {"accuracy": 0.598, "macro_f1": 0.5866, "fake_precision": 0.647, "fake_recall": 0.6641, "fake_f1": 0.6554, "real_precision": 0.5274, "real_recall": 0.5084, "real_f1": 0.5177, "auroc": 0.6972, "n 
+coolantpp twitter seed1 test: {"accuracy": 0.5309, "macro_f1": 0.4982, "fake_precision": 0.8148, "fake_recall": 0.2395, "fake_f1": 0.3702, "real_precision": 0.4731, "real_recall": 0.9262, "real_f1": 0.6262, "alignment_kl": 0 
+coolant twitter seed1 accuracy: 0.5076 +- n/a (n=1, sample std) macro_f1: 0.4596 +- n/a (n=1, sample std)  
+coolantpp twitter seed2 test: {"accuracy": 0.5828, "macro_f1": 0.5691, "fake_precision": 0.8218, "fake_recall": 0.3515, "fake_f1": 0.4924, "real_precision": 0.5048, "real_recall": 0.8966, "real_f1": 0.6459, "alignment_kl": 0 
+coolant twitter seed2 accuracy: 0.4978 +- n/a (n=1, sample std) macro_f1: 0.4841 +- n/a (n=1, sample std)  
+coolantpp twitter seed3 test: {"accuracy": 0.5918, "macro_f1": 0.5898, "fake_precision": 0.7355, "fake_recall": 0.4541, "fake_f1": 0.5615, "real_precision": 0.5125, "real_recall": 0.7785, "real_f1": 0.6181, "alignment_kl": 0 
+coolant twitter seed3 accuracy: 0.5622 +- n/a (n=1, sample std) macro_f1: 0.5571 +- n/a (n=1, sample std)  
+O3_DONE

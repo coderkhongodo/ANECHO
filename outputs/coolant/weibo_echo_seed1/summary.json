@@ -1,0 +1,42 @@
+{
+  "accuracy": {
+    "mean": 0.8937875751503006,
+    "n": 1,
+    "std": null
+  },
+  "macro_f1": {
+    "mean": 0.8937874685116409,
+    "n": 1,
+    "std": null
+  },
+  "fake_precision": {
+    "mean": 0.8947895791583166,
+    "n": 1,
+    "std": null
+  },
+  "fake_recall": {
+    "mean": 0.893,
+    "n": 1,
+    "std": null
+  },
+  "fake_f1": {
+    "mean": 0.8938938938938938,
+    "n": 1,
+    "std": null
+  },
+  "real_precision": {
+    "mean": 0.8927855711422845,
+    "n": 1,
+    "std": null
+  },
+  "real_recall": {
+    "mean": 0.8945783132530121,
+    "n": 1,
+    "std": null
+  },
+  "real_f1": {
+    "mean": 0.8936810431293881,
+    "n": 1,
+    "std": null
+  }
+}

@@ -1,0 +1,61 @@
+dataset	method	seed	seconds	epochs	scope
+Weibo-17	ANECHO	0	35.046		fit pipeline to test scoring (cached features)
+Weibo-17	ANECHO	1	35.1611		fit pipeline to test scoring (cached features)
+Weibo-17	ANECHO	2	34.4864		fit pipeline to test scoring (cached features)
+Weibo-17	EANN	1	10.6692	11	pipeline to validation and test scoring (cache state varies)
+Weibo-17	SpotFake	1	115.6296	20	pipeline to validation and test scoring (cache state varies)
+Weibo-17	MVAE	1	32.1737	15	pipeline to validation and test scoring (cache state varies)
+Weibo-17	MCAN	1	31.3982	17	pipeline to validation and test scoring (cache state varies)
+Weibo-17	CAFE	1	37.95	18	pipeline to validation and test scoring (cache state varies)
+Weibo-17	FND-CLIP	1	66.9746	11	pipeline to validation and test scoring (cache state varies)
+Weibo-17	COOLANT++	1	495.5	16	timed train and validation epochs
+Weibo-17	Linear reference	1	537.5	26	timed train and validation epochs
+Weibo-17	COOLANT	1	1823	22	train batches only (rounded progress times)
+Weibo-17	EANN	2	18.6175	18	pipeline to validation and test scoring (cache state varies)
+Weibo-17	SpotFake	2	3.1259	13	pipeline to validation and test scoring (cache state varies)
+Weibo-17	MVAE	2	27.8884	17	pipeline to validation and test scoring (cache state varies)
+Weibo-17	MCAN	2	31.413	20	pipeline to validation and test scoring (cache state varies)
+Weibo-17	CAFE	2	26.7158	13	pipeline to validation and test scoring (cache state varies)
+Weibo-17	FND-CLIP	2	16.9732	26	pipeline to validation and test scoring (cache state varies)
+Weibo-17	COOLANT++	2	502.3	17	timed train and validation epochs
+Weibo-17	Linear reference	2	568.0	20	timed train and validation epochs
+Weibo-17	COOLANT	2	2444	30	train batches only (rounded progress times)
+Weibo-17	EANN	3	12.3828	15	pipeline to validation and test scoring (cache state varies)
+Weibo-17	SpotFake	3	6.3734	16	pipeline to validation and test scoring (cache state varies)
+Weibo-17	MVAE	3	41.6068	25	pipeline to validation and test scoring (cache state varies)
+Weibo-17	MCAN	3	32.969	21	pipeline to validation and test scoring (cache state varies)
+Weibo-17	CAFE	3	34.6221	16	pipeline to validation and test scoring (cache state varies)
+Weibo-17	FND-CLIP	3	12.78	24	pipeline to validation and test scoring (cache state varies)
+Weibo-17	COOLANT++	3	644.7	21	timed train and validation epochs
+Weibo-17	Linear reference	3	413.5	15	timed train and validation epochs
+Weibo-17	COOLANT	3	1868	23	train batches only (rounded progress times)
+Weibo-21	ANECHO	0	23.0281		fit pipeline to test scoring (cached features)
+Weibo-21	ANECHO	1	30.2881		fit pipeline to test scoring (cached features)
+Weibo-21	ANECHO	2	30.9187		fit pipeline to test scoring (cached features)
+Weibo-21	EANN	1	7.4884	12	pipeline to validation and test scoring (cache state varies)
+Weibo-21	SpotFake	1	97.576	31	pipeline to validation and test scoring (cache state varies)
+Weibo-21	MVAE	1	27.8812	19	pipeline to validation and test scoring (cache state varies)
+Weibo-21	MCAN	1	43.3108	26	pipeline to validation and test scoring (cache state varies)
+Weibo-21	CAFE	1	22.9975	17	pipeline to validation and test scoring (cache state varies)
+Weibo-21	FND-CLIP	1	56.4501	15	pipeline to validation and test scoring (cache state varies)
+Weibo-21	COOLANT++	1	764.7	21	timed train and validation epochs
+Weibo-21	Linear reference	1	506.8	14	timed train and validation epochs
+Weibo-21	COOLANT	1	1549	19	train batches only (rounded progress times)
+Weibo-21	EANN	2	10.5559	15	pipeline to validation and test scoring (cache state varies)
+Weibo-21	SpotFake	2	4.2422	21	pipeline to validation and test scoring (cache state varies)
+Weibo-21	MVAE	2	28.7223	21	pipeline to validation and test scoring (cache state varies)
+Weibo-21	MCAN	2	27.4763	21	pipeline to validation and test scoring (cache state varies)
+Weibo-21	CAFE	2	27.5236	20	pipeline to validation and test scoring (cache state varies)
+Weibo-21	FND-CLIP	2	4.0081	12	pipeline to validation and test scoring (cache state varies)
+Weibo-21	COOLANT++	2	829.0	17	timed train and validation epochs
+Weibo-21	Linear reference	2	661.5	18	timed train and validation epochs
+Weibo-21	COOLANT	2	2672	24	train batches only (rounded progress times)
+Weibo-21	EANN	3	10.6945	13	pipeline to validation and test scoring (cache state varies)
+Weibo-21	SpotFake	3	3.7243	25	pipeline to validation and test scoring (cache state varies)
+Weibo-21	MVAE	3	34.9264	27	pipeline to validation and test scoring (cache state varies)
+Weibo-21	MCAN	3	36.8335	26	pipeline to validation and test scoring (cache state varies)
+Weibo-21	CAFE	3	18.7715	13	pipeline to validation and test scoring (cache state varies)
+Weibo-21	FND-CLIP	3	4.1733	13	pipeline to validation and test scoring (cache state varies)
+Weibo-21	COOLANT++	3	1052.5	26	timed train and validation epochs
+Weibo-21	Linear reference	3	443.7	13	timed train and validation epochs
+Weibo-21	COOLANT	3	2059	36	train batches only (rounded progress times)

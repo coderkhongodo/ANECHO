@@ -1,0 +1,31 @@
+{
+  "test": {
+    "accuracy": 0.8652849740932642,
+    "macro_f1": 0.865139751552795,
+    "fake_precision": 0.7993366500829188,
+    "fake_recall": 0.9323017408123792,
+    "fake_f1": 0.8607142857142858,
+    "real_precision": 0.9369369369369369,
+    "real_recall": 0.8112324492979719,
+    "real_f1": 0.8695652173913043,
+    "auroc": 0.9514358910913496
+  },
+  "val_accuracy": 0.8607068657875061,
+  "best_epoch": 2,
+  "epochs_run": 12,
+  "seconds": 7.488354682922363,
+  "config": {
+    "manifest": "COOLANT++/data/weibo21/manifest_echo.jsonl",
+    "text_encoder": "bert-base-chinese",
+    "model": "eann",
+    "clip": "OFA-Sys/chinese-clip-vit-base-patch16",
+    "seed": 1,
+    "epochs": 50,
+    "patience": 10,
+    "batch_size": 64,
+    "val_ratio": 0.1,
+    "events": 30,
+    "cache_dir": "cache",
+    "output_dir": "outputs/weibo21/eann/seed1"
+  }
+}

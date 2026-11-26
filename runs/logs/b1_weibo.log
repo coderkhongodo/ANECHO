@@ -1,0 +1,7 @@
+weibo spotfake seed1 test: {"accuracy": 0.8838, "macro_f1": 0.8838, "fake_precision": 0.878, "fake_recall": 0.892, "fake_f1": 0.8849, "real_p "best_epoch": 10 "seconds": 115  
+weibo eann seed1 test: {"accuracy": 0.8803, "macro_f1": 0.8803, "fake_precision": 0.8855, "fake_recall": 0.874, "fake_f1": 0.8797, "real_ "best_epoch": 1 "seconds": 10  
+weibo mvae seed1 test: {"accuracy": 0.501, "macro_f1": 0.3338, "fake_precision": 0.501, "fake_recall": 1.0, "fake_f1": 0.6676, "real_prec "best_epoch": 1 "seconds": 26  
+weibo cafe seed1 test: {"accuracy": 0.8798, "macro_f1": 0.8797, "fake_precision": 0.8893, "fake_recall": 0.868, "fake_f1": 0.8785, "real_ "best_epoch": 33 "seconds": 136  
+weibo mcan seed1 test: {"accuracy": 0.8813, "macro_f1": 0.8811, "fake_precision": 0.916, "fake_recall": 0.84, "fake_f1": 0.8764, "real_pr "best_epoch": 7 "seconds": 31  
+weibo fndclip seed1 test: {"accuracy": 0.9088, "macro_f1": 0.9088, "fake_precision": 0.9002, "fake_recall": 0.92, "fake_f1": 0.91, "real_pre "best_epoch": 1 "seconds": 66  
+B1_weibo_DONE

@@ -1,0 +1,2 @@
+train=6777 (3470 groups left out in turn) test=1996 views=5 objective=0.1340 20s
+test: {"accuracy": 0.8993, "macro_f1": 0.8993, "fake_precision": 0.9106, "fake_recall": 0.886, "fake_f1": 0.8981, "real_precision": 0.8886, "real_recall": 0.9127, "real_f1": 0.9004, "auroc": 0.9612, "nll": 0.2582}

@@ -1,0 +1,25 @@
+{
+  "test": {
+    "accuracy": 0.8981001727115717,
+    "macro_f1": 0.8975082882044974,
+    "fake_precision": 0.8607594936708861,
+    "fake_recall": 0.9206963249516441,
+    "fake_f1": 0.8897196261682243,
+    "real_precision": 0.9322314049586777,
+    "real_recall": 0.8798751950078003,
+    "real_f1": 0.9052969502407705
+  },
+  "setup": {
+    "variant": "fixed",
+    "epochs": 50,
+    "patience": 10,
+    "batch_size": 64,
+    "selection": "val",
+    "val_ratio": 0.1,
+    "manifest": "COOLANT++/data/weibo21/manifest_echo.jsonl",
+    "bert": "bert-base-chinese",
+    "max_tokens": 200,
+    "val_by": "event",
+    "resnet_weights": "IMAGENET1K_V1"
+  }
+}

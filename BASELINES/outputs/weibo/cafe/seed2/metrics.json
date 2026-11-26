@@ -1,0 +1,31 @@
+{
+  "test": {
+    "accuracy": 0.8717434869739479,
+    "macro_f1": 0.8717423280237351,
+    "fake_precision": 0.8712574850299402,
+    "fake_recall": 0.873,
+    "fake_f1": 0.8721278721278721,
+    "real_precision": 0.8722334004024145,
+    "real_recall": 0.8704819277108434,
+    "real_f1": 0.871356783919598,
+    "auroc": 0.9447941767068273
+  },
+  "val_accuracy": 0.9283819198608398,
+  "best_epoch": 3,
+  "epochs_run": 13,
+  "seconds": 26.71583390235901,
+  "config": {
+    "manifest": "COOLANT++/data/weibo/manifest_echo.jsonl",
+    "text_encoder": "bert-base-chinese",
+    "model": "cafe",
+    "clip": null,
+    "seed": 2,
+    "epochs": 50,
+    "patience": 10,
+    "batch_size": 64,
+    "val_ratio": 0.1,
+    "events": 30,
+    "cache_dir": "cache",
+    "output_dir": "outputs/weibo/cafe/seed2"
+  }
+}

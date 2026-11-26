@@ -1,0 +1,53 @@
+{
+  "test": {
+    "accuracy": 0.9173346693386774,
+    "macro_f1": 0.9173341506042558,
+    "fake_precision": 0.9212916246215943,
+    "fake_recall": 0.913,
+    "fake_f1": 0.9171270718232044,
+    "real_precision": 0.9134328358208955,
+    "real_recall": 0.9216867469879518,
+    "real_f1": 0.9175412293853074,
+    "auroc": 0.9707259036144579,
+    "nll": 0.22508792631529423
+  },
+  "objective": 0.10579191893339157,
+  "weights": {
+    "raw0": 0.025374889373779297,
+    "raw1": 0.5873638391494751,
+    "raw2": 0.3316553235054016,
+    "raw3": 0.08693636953830719,
+    "raw4": 1.2587867975234985,
+    "neutral1": 1.093807339668274,
+    "neutral3": 0.991965115070343,
+    "stage2": 33.08492660522461,
+    "stage3": 1.623003602027893,
+    "stage4": 0.16495631635189056,
+    "form": 0.38216301798820496,
+    "lex12": 18.045854568481445,
+    "lex24": 4.33875036239624,
+    "ridge": 0.8329898843765259
+  },
+  "left_out_groups": 3436,
+  "seconds": 33.37452697753906,
+  "config": {
+    "manifest": "../COOLANT++/data/weibo/manifest_echo.jsonl",
+    "image_root": null,
+    "text_encoder": "bert-base-chinese",
+    "views": "text,neutral,image,form,lexical",
+    "cross": false,
+    "groups": "echo",
+    "echo_threshold": 0.4,
+    "echo_text": true,
+    "echo_image": true,
+    "learn": true,
+    "val_ratio": 0.1,
+    "val_seed": 2,
+    "cap": 0,
+    "steps": 60,
+    "lr": 0.1,
+    "seed": 1,
+    "cache_dir": "cache",
+    "output_dir": "outputs/official_abl/nocross/seed2"
+  }
+}

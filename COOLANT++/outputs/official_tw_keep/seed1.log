@@ -1,0 +1,40 @@
+COOLANT++/data/twitter/manifest_2016.jsonl: train=12381 val=1382 test=1117 on cuda
+
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]
+Loading weights: 100%|██████████| 197/197 [00:00<00:00, 4913.87it/s]
+[transformers] [1mBertModel LOAD REPORT[0m from: bert-base-uncased
+Key                                        | Status     |  | 
+-------------------------------------------+------------+--+-
+cls.seq_relationship.bias                  | UNEXPECTED |  | 
+bert.pooler.dense.weight                   | UNEXPECTED |  | 
+cls.predictions.bias                       | UNEXPECTED |  | 
+cls.seq_relationship.weight                | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED |  | 
+cls.predictions.transform.dense.weight     | UNEXPECTED |  | 
+cls.predictions.transform.dense.bias       | UNEXPECTED |  | 
+bert.pooler.dense.bias                     | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+parameters: 137.1M total, 137.1M trainable
+epoch 01 loss=0.2972 cls=0.2759 cc=0.2501 rf=0.7540 reg=-0.4375 | val_acc=0.5246 proto_v/t=2.0/2.0 | 25.9s
+epoch 02 loss=-0.0238 cls=0.0070 cc=0.0793 rf=0.2981 reg=-0.5264 | val_acc=0.4884 proto_v/t=2.0/2.0 | 24.3s
+epoch 03 loss=-0.0419 cls=0.0021 cc=0.0312 rf=0.1861 reg=-0.5397 | val_acc=0.5384 proto_v/t=2.0/2.0 | 24.9s
+epoch 04 loss=-0.0458 cls=0.0014 cc=0.0223 rf=0.1418 reg=-0.5441 | val_acc=0.4986 proto_v/t=2.0/2.0 | 24.7s
+epoch 05 loss=-0.0481 cls=0.0010 cc=0.0167 rf=0.1104 reg=-0.5459 | val_acc=0.6657 proto_v/t=2.0/2.0 | 24.5s
+epoch 06 loss=-0.0495 cls=0.0008 cc=0.0139 rf=0.0835 reg=-0.5468 | val_acc=0.3951 proto_v/t=2.0/2.0 | 23.4s
+epoch 07 loss=-0.0513 cls=0.0005 cc=0.0088 rf=0.0648 reg=-0.5480 | val_acc=0.4616 proto_v/t=2.0/2.0 | 24.4s
+epoch 08 loss=-0.0520 cls=0.0004 cc=0.0069 rf=0.0536 reg=-0.5484 | val_acc=0.4023 proto_v/t=2.0/2.0 | 24.1s
+epoch 09 loss=-0.0525 cls=0.0003 cc=0.0058 rf=0.0440 reg=-0.5487 | val_acc=0.3980 proto_v/t=2.0/2.0 | 23.6s
+epoch 10 loss=-0.0529 cls=0.0003 cc=0.0048 rf=0.0361 reg=-0.5488 | val_acc=0.4906 proto_v/t=2.0/2.0 | 25.3s
+epoch 11 loss=-0.0532 cls=0.0002 cc=0.0044 rf=0.0296 reg=-0.5489 | val_acc=0.4219 proto_v/t=2.0/2.0 | 23.9s
+WARNING: the concept bank has collapsed (both modalities use fewer than 2 prototypes); try normalize=unit or a smaller lr / lambda_ca
+epoch 12 loss=-0.0533 cls=0.0002 cc=0.0044 rf=0.0244 reg=-0.5489 | val_acc=0.3546 proto_v/t=2.0/2.0 | 24.1s
+epoch 13 loss=-0.0528 cls=0.0003 cc=0.0070 rf=0.0211 reg=-0.5488 | val_acc=0.4863 proto_v/t=2.0/2.0 | 23.9s
+epoch 14 loss=-0.0535 cls=0.0002 cc=0.0045 rf=0.0144 reg=-0.5490 | val_acc=0.4530 proto_v/t=2.0/2.0 | 23.4s
+epoch 15 loss=-0.0537 cls=0.0002 cc=0.0037 rf=0.0134 reg=-0.5491 | val_acc=0.3676 proto_v/t=2.0/2.0 | 25.7s
+early stop: no improvement for 10 epochs
+test: {"accuracy": 0.5712, "macro_f1": 0.5707, "fake_precision": 0.6608, "fake_recall": 0.5241, "fake_f1": 0.5846, "real_precision": 0.4959, "real_recall": 0.635, "real_f1": 0.5569, "alignment_kl": 0.0584, "top1_agreement": 0.5336, "r_at_1": 0.0016, "prototype_perplexity_v": 2.0106, "prototype_perplexity_t": 2.0117, "gate_v": 0.2925, "gate_t": 0.2879, "gate_f": 0.4196}
+../COOLANT++/outputs/official_tw_keep/seed1 val_ {'label': (1382,), 'logits': (1382, 2), 'r': (1382, 768), 'log_alpha_v': (1382, 64), 'log_alpha_t': (1382, 64), 'log_gate': (1382, 3), 'ids': ()}
+../COOLANT++/outputs/official_tw_keep/seed1  {'label': (1117,), 'logits': (1117, 2), 'r': (1117, 768), 'log_alpha_v': (1117, 64), 'log_alpha_t': (1117, 64), 'log_gate': (1117, 3), 'ids': ()}

@@ -1,0 +1,25 @@
+{
+  "test": {
+    "accuracy": 0.4977618621307073,
+    "macro_f1": 0.4840646651270208,
+    "fake_precision": 0.6404109589041096,
+    "fake_recall": 0.29082426127527217,
+    "fake_f1": 0.4,
+    "real_precision": 0.44727272727272727,
+    "real_recall": 0.7784810126582279,
+    "real_f1": 0.5681293302540416
+  },
+  "setup": {
+    "variant": "fixed",
+    "epochs": 50,
+    "patience": 10,
+    "batch_size": 64,
+    "selection": "val",
+    "val_ratio": 0.1,
+    "manifest": "COOLANT++/data/twitter/manifest_2016.jsonl",
+    "bert": "bert-base-uncased",
+    "max_tokens": 200,
+    "val_by": "event",
+    "resnet_weights": "IMAGENET1K_V1"
+  }
+}

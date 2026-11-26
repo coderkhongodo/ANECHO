@@ -1,0 +1,5 @@
+# Weibo (EANN / Jin et al. release). Everything not listed keeps the default in
+# coolantpp/config.py, i.e. the paper's value (Supplementary Table S2).
+manifest: ../data/weibo/manifest.jsonl
+text_encoder: bert-base-chinese
+output_dir: outputs/weibo

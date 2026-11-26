@@ -1,0 +1,3 @@
+anecho holdout0 test: {"accuracy": 0.9249, "macro_f1": 0.924, "fake_precision": 0.9167, "fake_recall": 0.9149, "fake_f1": 0.9158, "real_precision": 0.9315, "real_recall": 0.9329, "real_f1": 0.9322, "auroc": 0.9772, " 
+coolant seed1 accuracy: 0.8981 +- n/a (n=1, sample std) macro_f1: 0.8975 +- n/a (n=1, sample std)  
+W1b_DONE

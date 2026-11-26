@@ -1,0 +1,44 @@
+train=6777 in 3470 echo groups, val=754 test=1996 on cuda; weight range 1.000-1.000
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 5078.85it/s]
+[transformers] [1mBertModel LOAD REPORT[0m from: bert-base-chinese
+Key                                        | Status     |  | 
+-------------------------------------------+------------+--+-
+cls.predictions.bias                       | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |  | 
+cls.predictions.transform.dense.bias       | UNEXPECTED |  | 
+cls.seq_relationship.bias                  | UNEXPECTED |  | 
+bert.pooler.dense.bias                     | UNEXPECTED |  | 
+cls.seq_relationship.weight                | UNEXPECTED |  | 
+cls.predictions.transform.dense.weight     | UNEXPECTED |  | 
+bert.pooler.dense.weight                   | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+epoch 01 loss=0.3241 | val_acc=0.8899 auroc=0.9422 | 15.0s
+epoch 02 loss=0.1063 | val_acc=0.8714 auroc=0.9378 | 27.7s
+epoch 03 loss=0.0481 | val_acc=0.9244 auroc=0.9678 | 14.1s
+epoch 04 loss=0.0273 | val_acc=0.9032 auroc=0.9551 | 27.3s
+epoch 05 loss=0.0135 | val_acc=0.9218 auroc=0.9649 | 14.1s
+epoch 06 loss=0.0080 | val_acc=0.9310 auroc=0.9663 | 25.6s
+epoch 07 loss=0.0087 | val_acc=0.9032 auroc=0.9549 | 14.1s
+epoch 08 loss=0.0055 | val_acc=0.8873 auroc=0.9373 | 24.2s
+epoch 09 loss=0.0039 | val_acc=0.9257 auroc=0.9584 | 16.9s
+epoch 10 loss=0.0022 | val_acc=0.9297 auroc=0.9602 | 24.9s
+epoch 11 loss=0.0021 | val_acc=0.9204 auroc=0.9565 | 14.0s
+epoch 12 loss=0.0024 | val_acc=0.9085 auroc=0.9475 | 23.7s
+epoch 13 loss=0.0021 | val_acc=0.8700 auroc=0.9252 | 15.2s
+epoch 14 loss=0.0029 | val_acc=0.9350 auroc=0.9643 | 24.0s
+epoch 15 loss=0.0113 | val_acc=0.9310 auroc=0.9628 | 15.8s
+epoch 16 loss=0.0056 | val_acc=0.9363 auroc=0.9581 | 22.7s
+epoch 17 loss=0.0039 | val_acc=0.8926 auroc=0.9333 | 18.1s
+epoch 18 loss=0.0012 | val_acc=0.9164 auroc=0.9473 | 23.7s
+epoch 19 loss=0.0009 | val_acc=0.9257 auroc=0.9482 | 15.2s
+epoch 20 loss=0.0026 | val_acc=0.8873 auroc=0.9370 | 25.0s
+epoch 21 loss=0.0006 | val_acc=0.9125 auroc=0.9441 | 17.0s
+epoch 22 loss=0.0005 | val_acc=0.9125 auroc=0.9427 | 22.8s
+epoch 23 loss=0.0004 | val_acc=0.9191 auroc=0.9458 | 17.5s
+epoch 24 loss=0.0004 | val_acc=0.9138 auroc=0.9435 | 19.0s
+epoch 25 loss=0.0003 | val_acc=0.9297 auroc=0.9514 | 29.9s
+epoch 26 loss=0.0003 | val_acc=0.9204 auroc=0.9449 | 30.0s
+test: {"accuracy": 0.8993, "macro_f1": 0.8993, "fake_precision": 0.8875, "fake_recall": 0.915, "fake_f1": 0.901, "real_precision": 0.9119, "real_recall": 0.8835, "real_f1": 0.8975, "auroc": 0.9562}

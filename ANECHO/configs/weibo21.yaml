@@ -1,0 +1,4 @@
+# Weibo-21 with images (official MDFEND split; images re-fetched via MCFEND, see COOLANT++/tools/prepare_weibo21.py)
+manifest: ../data/weibo21/manifest_echo.jsonl
+text_encoder: bert-base-chinese
+output_dir: outputs/weibo21

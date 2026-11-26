@@ -1,0 +1,19 @@
+weibo spotfake seed1 test: {"accuracy": 0.8838, "macro_f1": 0.8838, "fake_precision": 0.878, "fake_recall": 0.892, "fake_f1": 0.8849, "real_p "best_epoch": 10 "seconds": 115  
+weibo eann seed1 test: {"accuracy": 0.8803, "macro_f1": 0.8803, "fake_precision": 0.8855, "fake_recall": 0.874, "fake_f1": 0.8797, "real_ "best_epoch": 1 "seconds": 10  
+weibo mvae seed1 test: {"accuracy": 0.8712, "macro_f1": 0.8712, "fake_precision": 0.8682, "fake_recall": 0.876, "fake_f1": 0.8721, "real_ "best_epoch": 5 "seconds": 32  
+weibo cafe seed1 test: {"accuracy": 0.8798, "macro_f1": 0.8797, "fake_precision": 0.8893, "fake_recall": 0.868, "fake_f1": 0.8785, "real_ "best_epoch": 33 "seconds": 136  
+weibo mcan seed1 test: {"accuracy": 0.8813, "macro_f1": 0.8811, "fake_precision": 0.916, "fake_recall": 0.84, "fake_f1": 0.8764, "real_pr "best_epoch": 7 "seconds": 31  
+weibo fndclip seed1 test: {"accuracy": 0.9088, "macro_f1": 0.9088, "fake_precision": 0.9002, "fake_recall": 0.92, "fake_f1": 0.91, "real_pre "best_epoch": 1 "seconds": 66  
+weibo spotfake seed2 test: {"accuracy": 0.8587, "macro_f1": 0.8587, "fake_precision": 0.8686, "fake_recall": 0.846, "fake_f1": 0.8571, "real_ "best_epoch": 3 "seconds": 3  
+weibo eann seed2 test: {"accuracy": 0.8612, "macro_f1": 0.8609, "fake_precision": 0.8986, "fake_recall": 0.815, "fake_f1": 0.8547, "real_ "best_epoch": 8 "seconds": 18  
+weibo mvae seed2 test: {"accuracy": 0.8758, "macro_f1": 0.8757, "fake_precision": 0.8909, "fake_recall": 0.857, "fake_f1": 0.8736, "real_ "best_epoch": 7 "seconds": 27  
+weibo cafe seed2 test: {"accuracy": 0.8843, "macro_f1": 0.8843, "fake_precision": 0.888, "fake_recall": 0.88, "fake_f1": 0.884, "real_pre "best_epoch": 19 "seconds": 94  
+weibo mcan seed2 test: {"accuracy": 0.8873, "macro_f1": 0.8873, "fake_precision": 0.891, "fake_recall": 0.883, "fake_f1": 0.887, "real_pr "best_epoch": 10 "seconds": 31  
+weibo fndclip seed2 test: {"accuracy": 0.9073, "macro_f1": 0.9073, "fake_precision": 0.9112, "fake_recall": 0.903, "fake_f1": 0.9071, "real_ "best_epoch": 16 "seconds": 16  
+weibo spotfake seed3 test: {"accuracy": 0.8697, "macro_f1": 0.8697, "fake_precision": 0.887, "fake_recall": 0.848, "fake_f1": 0.8671, "real_p "best_epoch": 6 "seconds": 6  
+weibo eann seed3 test: {"accuracy": 0.8542, "macro_f1": 0.8533, "fake_precision": 0.9205, "fake_recall": 0.776, "fake_f1": 0.8421, "real_ "best_epoch": 5 "seconds": 12  
+weibo mvae seed3 test: {"accuracy": 0.8753, "macro_f1": 0.8751, "fake_precision": 0.8999, "fake_recall": 0.845, "fake_f1": 0.8716, "real_ "best_epoch": 15 "seconds": 41  
+weibo cafe seed3 test: {"accuracy": 0.8642, "macro_f1": 0.8638, "fake_precision": 0.9119, "fake_recall": 0.807, "fake_f1": 0.8562, "real_ "best_epoch": 4 "seconds": 31  
+weibo mcan seed3 test: {"accuracy": 0.8898, "macro_f1": 0.8897, "fake_precision": 0.9114, "fake_recall": 0.864, "fake_f1": 0.8871, "real_ "best_epoch": 11 "seconds": 32  
+weibo fndclip seed3 test: {"accuracy": 0.9023, "macro_f1": 0.9023, "fake_precision": 0.9021, "fake_recall": 0.903, "fake_f1": 0.9025, "real_ "best_epoch": 14 "seconds": 12  
+B1_weibo_DONE

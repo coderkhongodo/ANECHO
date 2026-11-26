@@ -1,0 +1,4 @@
+coolantpp rerun seed1 test: {"accuracy": 0.5712, "macro_f1": 0.5707, "fake_precision": 0.6608, "fake_recall": 0.5241, "fake_f1": 0.5846, "real 
+coolantpp rerun seed2 test: {"accuracy": 0.5998, "macro_f1": 0.5967, "fake_precision": 0.6713, "fake_recall": 0.5972, "fake_f1": 0.6321, "real 
+coolantpp rerun seed3 test: {"accuracy": 0.65, "macro_f1": 0.6258, "fake_precision": 0.6662, "fake_recall": 0.7854, "fake_f1": 0.7209, "real_p 
+R1_DONE

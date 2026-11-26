@@ -1,0 +1,31 @@
+train=4329 in 3594 echo groups, val=481 test=1158 on cuda; weight range 1.000-1.000
+Loading weights:   0%|          | 0/197 [00:00<?, ?it/s]Loading weights: 100%|██████████| 197/197 [00:00<00:00, 5427.15it/s]
+[transformers] [1mBertModel LOAD REPORT[0m from: bert-base-chinese
+Key                                        | Status     |  | 
+-------------------------------------------+------------+--+-
+cls.seq_relationship.weight                | UNEXPECTED |  | 
+bert.pooler.dense.bias                     | UNEXPECTED |  | 
+cls.predictions.transform.dense.bias       | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |  | 
+bert.pooler.dense.weight                   | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED |  | 
+cls.predictions.bias                       | UNEXPECTED |  | 
+cls.predictions.transform.dense.weight     | UNEXPECTED |  | 
+cls.seq_relationship.bias                  | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+epoch 01 loss=0.4777 | val_acc=0.8503 auroc=0.9169 | 34.4s
+epoch 02 loss=0.2366 | val_acc=0.8420 auroc=0.9303 | 35.9s
+epoch 03 loss=0.1136 | val_acc=0.8857 auroc=0.9380 | 35.3s
+epoch 04 loss=0.0556 | val_acc=0.8773 auroc=0.9433 | 28.0s
+epoch 05 loss=0.0271 | val_acc=0.8711 auroc=0.9372 | 23.9s
+epoch 06 loss=0.0159 | val_acc=0.8233 auroc=0.9385 | 36.4s
+epoch 07 loss=0.0101 | val_acc=0.8420 auroc=0.9318 | 37.0s
+epoch 08 loss=0.0069 | val_acc=0.8295 auroc=0.9323 | 34.9s
+epoch 09 loss=0.0049 | val_acc=0.8669 auroc=0.9412 | 35.9s
+epoch 10 loss=0.0035 | val_acc=0.8233 auroc=0.9364 | 36.8s
+epoch 11 loss=0.0029 | val_acc=0.8545 auroc=0.9371 | 35.4s
+epoch 12 loss=0.0021 | val_acc=0.8150 auroc=0.9338 | 32.5s
+epoch 13 loss=0.0023 | val_acc=0.8503 auroc=0.9376 | 37.3s
+test: {"accuracy": 0.9016, "macro_f1": 0.901, "fake_precision": 0.8657, "fake_recall": 0.9226, "fake_f1": 0.8933, "real_precision": 0.9341, "real_recall": 0.8846, "real_f1": 0.9087, "auroc": 0.9581}

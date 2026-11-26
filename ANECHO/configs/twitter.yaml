@@ -1,0 +1,4 @@
+# MediaEval 2016 official split
+manifest: ../data/twitter/manifest_2016.jsonl
+text_encoder: bert-base-uncased
+output_dir: outputs/twitter2016

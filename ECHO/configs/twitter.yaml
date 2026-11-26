@@ -1,0 +1,4 @@
+# MediaEval 2016 official split; echo groups are posts with the same image or near-duplicate text.
+manifest: ../data/twitter/manifest_2016.jsonl
+text_encoder: bert-base-uncased
+output_dir: outputs/twitter2016
